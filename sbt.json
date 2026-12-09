@@ -1,0 +1,23 @@
+{
+    "name": "Vasunin Soulbound Token",
+    "description": "Non-transferable digital certificate created for Blockchain Laboratory Work No. 7 on TON Testnet.",
+    "image": "https://i11usiongid.github.io/vasunin-nft/collection.png",
+    "attributes": [
+        {
+            "trait_type": "Type",
+            "value": "Soulbound Token"
+        },
+        {
+            "trait_type": "Transferable",
+            "value": "No"
+        },
+        {
+            "trait_type": "Network",
+            "value": "TON Testnet"
+        },
+        {
+            "trait_type": "Laboratory Work",
+            "value": "7"
+        }
+    ]
+}
