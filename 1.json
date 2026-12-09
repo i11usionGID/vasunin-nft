@@ -1,0 +1,15 @@
+{
+    "name": "Vasunin NFT #1 - Evolution",
+    "description": "Unique NFT number 1 from Vasunin NFT Collection.",
+    "image": "https://i11usionGid.github.io/vasunin-nft/1.png",
+    "attributes": [
+        {
+            "trait_type": "Series",
+            "value": "Evolution"
+        },
+        {
+            "trait_type": "Index",
+            "value": "1"
+        }
+    ]
+}

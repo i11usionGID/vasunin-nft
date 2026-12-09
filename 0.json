@@ -1,0 +1,15 @@
+{
+    "name": "Vasunin NFT #0 - Genesis",
+    "description": "Unique NFT number 0 from Vasunin NFT Collection.",
+    "image": "https://i11usionGid.github.io/vasunin-nft/0.png",
+    "attributes": [
+        {
+            "trait_type": "Series",
+            "value": "Genesis"
+        },
+        {
+            "trait_type": "Index",
+            "value": "0"
+        }
+    ]
+}

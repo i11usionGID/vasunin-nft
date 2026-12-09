@@ -1,0 +1,15 @@
+{
+    "name": "Vasunin NFT #2 - Infinity",
+    "description": "Unique NFT number 2 from Vasunin NFT Collection.",
+    "image": "https://i11usionGid.github.io/vasunin-nft/2.png",
+    "attributes": [
+        {
+            "trait_type": "Series",
+            "value": "Infinity"
+        },
+        {
+            "trait_type": "Index",
+            "value": "2"
+        }
+    ]
+}
